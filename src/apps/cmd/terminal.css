@@ -1,0 +1,129 @@
+.terminal-window {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+.terminal-app {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background: #000;
+  color: #c0c0c0;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 13px;
+  line-height: 1.2;
+  padding: 4px 6px;
+  box-sizing: border-box;
+}
+
+.terminal-output {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-bottom: 0;
+  min-height: 0;
+}
+
+.terminal-line {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  margin: 0;
+  padding: 0;
+  color: #c0c0c0;
+}
+
+.terminal-header {
+  color: #fff;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.terminal-subtitle {
+  color: #fff;
+  font-style: normal;
+  margin-bottom: 0;
+}
+
+.terminal-command-echo {
+  color: #fff;
+}
+
+.terminal-success {
+  color: #00ff00;
+}
+
+.terminal-error {
+  color: #ff0000;
+}
+
+.terminal-warning {
+  color: #ffff00;
+}
+
+.terminal-input-line {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  flex-shrink: 0;
+  padding-top: 0;
+}
+
+.terminal-prompt {
+  color: #fff;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.terminal-input {
+  flex: 1 1 auto;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 13px;
+  padding: 0;
+  margin: 0;
+  caret-color: #fff;
+}
+
+.terminal-input::selection {
+  background: #fff;
+  color: #000;
+}
+
+/* Scrollbar styling */
+.terminal-output::-webkit-scrollbar {
+  width: 16px;
+}
+
+.terminal-output::-webkit-scrollbar-track {
+  background: #000;
+}
+
+.terminal-output::-webkit-scrollbar-thumb {
+  background: #404040;
+  border: 2px solid #000;
+}
+
+.terminal-output::-webkit-scrollbar-thumb:hover {
+  background: #606060;
+}
+
+.terminal-output::-webkit-scrollbar-button {
+  background: #303030;
+  height: 16px;
+}
+
+.terminal-output::-webkit-scrollbar-button:hover {
+  background: #404040;
+}
+
+/* XP window styling overrides for terminal */
+.xp-window--cmd .xp-window-content {
+  padding: 0;
+  overflow: hidden;
+}
