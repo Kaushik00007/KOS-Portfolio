@@ -247,44 +247,11 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.6);
 }
 
-.taskbar-left,
-.taskbar-center,
-.taskbar-right {
-  display: flex;
-  align-items: center;
-  height: 100%;
-}
-
-.taskbar-left {
-  gap: 0;
-  flex-shrink: 0;
-}
-
-.taskbar-center {
-  flex: 1 1 auto;
-  padding: 0 4px;
-  overflow: hidden;
-}
-
-.taskbar-right {
-  gap: 0;
-  display: flex;
-  align-items: center;
-  flex-shrink: 0;
-  height: 100%;
-  padding-right: 4px;
-  background: url('/assets/icons/system-tray.webp');
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-}
-
 .system-tray {
   display: flex;
   align-items: center;
   gap: 4px;
   padding: 0 6px;
-  border-left: 1px solid rgba(16, 56, 150, 0.8);
-  border-right: 1px solid rgba(86, 137, 229, 0.4);
   height: 100%;
 }
 
