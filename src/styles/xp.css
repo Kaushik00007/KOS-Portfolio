@@ -472,7 +472,7 @@ body {
   --glass: rgba(255, 255, 255, 0.06);
   --shadow: 0 6px 18px rgba(6, 25, 65, 0.35);
   --radius: 6px;
-  --taskbar-height: 40px;
+  --taskbar-height: 30px;
   --icon-size: 64px;
   --icon-gap: 12px;
 }
@@ -698,9 +698,9 @@ body {
   align-items: center;
   justify-content: space-between;
   padding: 0;
-  background: linear-gradient(to bottom, #245edc 0%, #1941a5 3%, #1941a5 97%, #245edc 100%);
-  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.2);
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  background: url('/assets/icons/taskbar-bg.webp') top left / auto 100% repeat-x;
+  border-top: none;
+  box-shadow: none;
   z-index: 9500;
   pointer-events: auto;
 }
@@ -710,32 +710,33 @@ body {
 .taskbar-right {
   display: flex;
   align-items: center;
+  height: 100%;
 }
 
 .taskbar-left {
   gap: 0;
   flex-shrink: 0;
+  margin: 0;
+  padding: 0;
 }
 
 .taskbar-center {
   flex: 1;
   padding: 0;
+  margin: 0;
   overflow: hidden;
-  background: linear-gradient(to bottom, #3a6ea5 0%, #2b5797 100%);
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
-  border-bottom: 1px solid rgba(0, 0, 0, 0.3);
-  height: 100%;
+  background: transparent;
+  border: none;
 }
 
 .taskbar-right {
-  gap: 6px;
+  gap: 4px;
   flex-shrink: 0;
-  padding: 0 8px;
-  margin: 2px 6px;
-  background: linear-gradient(to bottom, #4f8ad9, #2b65c9);
-  border: 1px solid rgba(0, 0, 0, 0.4);
-  border-left: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.2), inset 1px 0 0 rgba(0, 0, 0, 0.3);
+  padding: 0 4px 0 10px;
+  margin: 0;
+  background: url('/assets/icons/system-tray.webp') top left / auto 100% repeat-x;
+  border-left: 1px solid #1042af;
+  box-shadow: inset 1px 0 0 #5aa1ee;
 }
 
 .start-btn {
@@ -745,11 +746,11 @@ body {
   border-radius: 0;
   background: transparent;
   color: white;
-  font-weight: 600;
   cursor: pointer;
-  margin: 2px 6px;
-  border: 1px solid rgba(0, 0, 0, 0.4);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4);
+  margin: 0;
+  border: none;
+  box-shadow: none;
+  height: 100%;
 }
 
 .taskbar-windows {
@@ -793,14 +794,13 @@ body {
 .clock {
   color: #ffffff;
   font-size: 11px;
-  padding: 0 10px;
+  padding: 0 6px 0 2px;
   font-weight: 400;
-  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
-  line-height: 1;
+  text-shadow: none;
+  line-height: var(--taskbar-height);
   height: 100%;
   display: flex;
   align-items: center;
-  border-left: 1px solid rgba(16, 56, 150, 0.8);
 }
 
 .start-menu {
